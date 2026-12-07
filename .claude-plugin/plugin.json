@@ -1,0 +1,10 @@
+{
+  "name": "band-bar",
+  "version": "0.1.0",
+  "description": "One row of buttons (Dashboard, Workers, Tasks, System) above the prompt, with each mod's info line under it.",
+  "author": { "name": "ai", "url": "https://github.com/verzth" },
+  "homepage": "https://github.com/verzth/claude-bandbar",
+  "repository": "https://github.com/verzth/claude-bandbar",
+  "license": "MIT",
+  "keywords": ["band", "buttons", "layout", "mod"]
+}

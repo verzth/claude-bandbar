@@ -1,0 +1,8 @@
+{
+  "name": "claude-bandbar",
+  "owner": { "name": "ai", "url": "https://github.com/verzth" },
+  "metadata": { "description": "One button row above the Claude Code prompt" },
+  "plugins": [
+    { "name": "band-bar", "source": "./", "description": "One row of buttons for bi-dash, workers, tasklist and sysmon above the prompt.", "version": "0.1.0" }
+  ]
+}
